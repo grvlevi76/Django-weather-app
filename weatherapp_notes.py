@@ -1,0 +1,1 @@
+#base.html -> involves a python embedded code to share a some portion of code to all the web pages
